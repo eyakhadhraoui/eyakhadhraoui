@@ -113,16 +113,7 @@ Narrative 2D game exploring depression and trauma, built over 6 months with an e
 
 ---
 
-### 💼 Experience
 
-| Company | Role | Period |
-|---|---|---|
-| VERMEG | Full-Stack & AI Developer Intern | Ongoing |
-| Tessi / Owliance | Full-Stack Developer Intern | 07/2025 – 08/2025 |
-| Orange – DSI | Backend Developer Intern | 07/2024 – 08/2024 |
-| New Medical Horizons | Initiation Intern (PACS/RIS) | 07/2023 |
-
----
 
 ### 📫 Let's Connect
 
