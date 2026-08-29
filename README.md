@@ -22,7 +22,6 @@
 - 🏗️ Experienced in building business web applications (insurance, healthcare, tourism) in Agile environments
 - 🤖 Building AI-driven systems: OCR, fraud detection, RAG, and multi-agent orchestration with LangGraph
 - 🐳 Comfortable with Docker, CI/CD pipelines, and microservices architecture (Eureka, API Gateway)
-- 🎯 Currently looking for a **final-year internship (PFE)** to work on challenging technical projects
 - 🌱 Autonomous, rigorous, and quick to adapt to new business contexts
 
 ---
