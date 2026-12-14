@@ -1,5 +1,5 @@
 <!-- ============ HEADER ============ -->
-<p align="center"><img width="100%" src="header.svg" alt="Eya Khadhraoui"/></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/eyakhadhraoui/eyakhadhraoui/main/header.svg" alt="Eya Khadhraoui"/></p>
 
 <p align="center">
   <a href="https://github.com/eyakhadhraoui">
