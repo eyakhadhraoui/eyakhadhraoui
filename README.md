@@ -1,5 +1,5 @@
 <!-- ============ HEADER ============ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:ff6fa5,100:c850c0&height=230&section=header&text=Eya%20Khadhraoui&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=twinkling&desc=%F0%9F%8C%B8%20%C3%89tudiante%20Ing%C3%A9nieur%20G%C3%A9nie%20Logiciel%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20IA%20%26%20Agents%20%F0%9F%8C%B8&descAlignY=57&descSize=17"/>
+<p align="center"><img width="100%" src="header.svg" alt="Eya Khadhraoui"/></p>
 
 <p align="center">
   <a href="https://github.com/eyakhadhraoui">
@@ -163,11 +163,11 @@ Jeu 2D narratif explorant la dépression et le traumatisme, développé sur 6 mo
 ## 💌 Me contacter
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/VOTRE-LIEN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-FF4D9D?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/eya-khadhraoui/"><img src="https://img.shields.io/badge/LinkedIn-FF4D9D?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:eya.khadhraoui@esprit.tn"><img src="https://img.shields.io/badge/Email-C850C0?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
 📍 Ariana, Tunisie
 🚀 **Ouverte aux opportunités de stage de fin d'études (PFE)** 💖
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c850c0,50:ff6fa5,100:ff9a9e&height=120&section=footer&animation=twinkling"/>
+<p align="center"><img width="100%" src="footer.svg" alt=""/></p>
