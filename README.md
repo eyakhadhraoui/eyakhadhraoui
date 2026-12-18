@@ -155,7 +155,7 @@ Jeu 2D narratif explorant la dépression et le traumatisme, développé sur 6 mo
 ## 🐍 Ma contribution en action
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/eyakhadhraoui/eyakhadhraoui/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
+  <img src="https://raw.githubusercontent.com/eyakhadhraoui/eyakhadhraoui/output/github-snake-dark.svg" alt="snake animation"/>
 </p>
 
 ---
@@ -170,4 +170,4 @@ Jeu 2D narratif explorant la dépression et le traumatisme, développé sur 6 mo
 📍 Ariana, Tunisie
 🚀 **Ouverte aux opportunités de stage de fin d'études (PFE)** 💖
 
-<p align="center"><img width="100%" src="footer.svg" alt=""/></p>
+<p align="center"><img width="100%" src="https://raw.githubusercontent.com/eyakhadhraoui/eyakhadhraoui/main/footer.svg" alt=""/></p>
